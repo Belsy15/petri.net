@@ -1,0 +1,15 @@
+# Reflexiones
+
+En este ejercicio se implementaron dos representaciones de una red de Petri.
+
+La primera fue una lista de pares que representa los arcos del grafo.
+La segunda fue un mapa que representa una lista de adyacencia.
+
+La lista de pares es más simple de implementar, pero requiere recorrer toda
+la lista para encontrar las conexiones.
+
+El mapa permite encontrar más rápido los nodos conectados, pero requiere
+más estructura al momento de crear la red.
+
+Para el marcado se utilizó una lista porque es simple y suficiente para
+representar los lugares que tienen ficha.
